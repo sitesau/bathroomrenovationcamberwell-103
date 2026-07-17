@@ -1,0 +1,18 @@
+{
+  "wheel_id": 101,
+  "structure": "umbrella",
+  "slug": "bathroomrenovationcamberwell-103",
+  "project": "ensuite-renovation-camberwell-comparison-b-103",
+  "parent_t1_ref": "bathroomrenovationcamberwell-002",
+  "node_role": "feeder",
+  "money_target": "bathroomrenovationcamberwell.com.au",
+  "primary_kw": "ensuite renovation camberwell comparison",
+  "intended_url": "https://aumedia.neocities.org/ensuite-renovation-camberwell-comparison-b-103/index.html",
+  "links": [
+    {
+      "target_url": "https://ensuite-renovation-camberwell-b-152.surge.sh/",
+      "anchor": "ensuite renovation camberwell",
+      "rel": "follow"
+    }
+  ]
+}
